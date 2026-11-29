@@ -37,3 +37,5 @@
 ## 🎮 游戏开发
 
 - [星汉战棋](https://github.com/DrLightko/XingHanChess)
+
+- [泡泡战机](https://github.com/DrLightko/BubbleFighter)
