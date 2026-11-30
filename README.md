@@ -34,8 +34,10 @@
 
 - [清明游小记](https://github.com/DrLightko/DrLightko/blob/main/life-insights/%E6%B8%85%E6%98%8E%E6%B8%B8%E5%BA%94%E5%8E%BF.md)
 
-## 🎮 游戏开发
+## 🎮 软件开发
 
 - [星汉战棋](https://github.com/DrLightko/XingHanChess)
 
 - [泡泡战机](https://github.com/DrLightko/BubbleFighter)
+
+- [卡农百科](https://github.com/DrLightko/HayDayWiki)
